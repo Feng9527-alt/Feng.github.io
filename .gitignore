@@ -8,3 +8,6 @@ public/
 _multiconfig.yml
 .deploy_git/
 themes/fluid/
+hexohub-analytics-*.json
+*service-account*.json
+ga4*.json
