@@ -1,5 +1,5 @@
 ---
-title: PHP 基础（肥鱼版）
+title: PHP 基础
 date: 2026-12-10 18:40:00
 tags:
   - PHP
