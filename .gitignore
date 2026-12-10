@@ -11,3 +11,4 @@ themes/fluid/
 hexohub-analytics-*.json
 *service-account*.json
 ga4*.json
+*.bak-*
